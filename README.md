@@ -117,3 +117,9 @@ Buttons can be remapped in the Pocket's controls menu.
 Each release includes **EmDav-SSV-Source-v0.2.2.zip** with the Quartus project, every game's build files, the CPU microcode tools, the build script and notices, and **SHA256SUMS.txt**. [Quartus build guide](docs/BUILD.md)
 
 Pocket port and hardware testing by **EmDav**. The SSV board comes from [meathax's Sammy Seta Visco MiSTer core](https://github.com/meathax/meatsauce/tree/00383ea96e0ba72af8039b32b895a952eec2d832). The compact V60 CPU comes from [mmnbass's Sega System 32 Pocket core](https://github.com/mmnbass/openfpga-System32/tree/abf462f0ef50ef2481ea66e1a7c969cf1fc6d034). Both projects credit [MAME](https://github.com/mamedev/mame) as their behavioral reference, and the ROM set definitions follow MAME. Licensed under GPL-3.0; third-party notices are in the source archive. The arcade games and their artwork belong to their respective rights holders.
+
+## Support
+
+This core is free and always will be. If you'd like to support my Pocket porting work, you can [buy me a coffee](https://buymeacoffee.com/emdavfpgav).
+
+<a href="https://buymeacoffee.com/emdavfpgav"><img src="https://raw.githubusercontent.com/emdavfpga-code/openFPGA-Battletoads/1a2ee0d9f5565688d263b91995d32ef1c2679331/docs/images/buy-me-a-coffee-qr.png" alt="Buy Me a Coffee QR code" width="180"></a>
